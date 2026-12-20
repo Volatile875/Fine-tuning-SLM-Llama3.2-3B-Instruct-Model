@@ -1,0 +1,290 @@
+[
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Can you briefly summarize the five core values or principles expected of every employee?"
+      },
+      {
+        "role": "assistant",
+        "content": "Every Aditi employee is expected to act with integrity (honesty, transparency, fairness), show respect to colleagues, clients, and stakeholders, uphold confidentiality for company and client data, comply with all applicable laws and policies, and promote a safe workplace by avoiding conduct harmful to health, safety, or wellbeing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "How should I handle a situation where my personal interest might conflict with my work duties?"
+      },
+      {
+        "role": "assistant",
+        "content": "You should avoid situations where personal interests conflict with your company duties. If any potential conflict of interest arises, you must disclose it immediately."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "My brother's company is bidding to become a vendor for my team at Aditi. What should I do?"
+      },
+      {
+        "role": "assistant",
+        "content": "This is a potential conflict of interest. Under Aditi's Workplace Conduct policy, you must avoid situations where personal interests conflict with your company duties and disclose any potential conflict immediately."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "A former colleague asked me for an internal Aditi template containing client details. Is it okay to send it?"
+      },
+      {
+        "role": "assistant",
+        "content": "No. Confidential company and client data must never be disclosed without proper authorization. Sharing internal documents containing client details would violate Aditi's Data Protection & Confidentiality policy."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "A journalist reached out to me on LinkedIn for an official comment about Aditi. Can I respond on behalf of the company?"
+      },
+      {
+        "role": "assistant",
+        "content": "No, unless you are officially authorized to do so. Under Aditi's Social Media & Public Communication policy, only authorized personnel may speak on behalf of the Company."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Who is allowed to speak publicly on behalf of Aditi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Only authorized personnel may speak on behalf of Aditi."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Can I work for a competitor on a contract basis while employed at Aditi?"
+      },
+      {
+        "role": "assistant",
+        "content": "No. Aditi strictly expects employees to focus exclusively on their role at Aditi and avoid engaging in work with competitors, other companies, suppliers, or customers during their association with the organization."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "I am worried my manager will retaliate if I report an unethical practice. Does Aditi protect whistleblowers?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes. Aditi explicitly states that reports of suspected policy violations, unethical behavior, or illegal activities are handled confidentially, and retaliation against whistleblowers will not be tolerated. Aditi also maintains zero tolerance for retaliation under its Workplace Conduct standards."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Does every mistake automatically result in being fired at Aditi?"
+      },
+      {
+        "role": "assistant",
+        "content": "No. Aditi believes in accountability, fairness, and the opportunity to learn from mistakes. Disciplinary responses depend on the nature, intent, and impact of the violation after a fair and transparent review, and can range from a verbal or written warning or mandatory counseling/retraining to suspension, reassignment, termination (in severe or repeated cases), or legal action if laws are breached."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "What is Aditi's overall philosophy on handling policy violations?"
+      },
+      {
+        "role": "assistant",
+        "content": "Aditi believes in accountability, fairness, and the opportunity to learn from mistakes, while treating violations of the Code, Company policies, or legal requirements with seriousness and objectivity. Every disciplinary decision is made after a fair and transparent review based on the nature, intent, and impact of the violation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "A consultant working with my team shared confidential client data on social media without permission. Does our Code of Conduct cover this, and what should I do?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, this is covered by multiple sections of Aditi's Code of Conduct:\n1. Scope: The Code applies to third parties such as consultants acting on the Company's behalf.\n2. Data Protection & Confidentiality: Confidential company and client data must never be disclosed without proper authorization.\n3. Social Media & Public Communication: Online posting must follow Aditi's Social Media Policy, and only authorized personnel may speak on behalf of the Company.\n\nYou should report this suspected policy violation to the People Department, where it will be handled confidentially and without retaliation."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Can a remote employee take a second job with a client and share Aditi's internal tools to help them?"
+      },
+      {
+        "role": "assistant",
+        "content": "No. First, the Code of Conduct applies to all employees regardless of location. Second, the Dual/Simultaneous Employment policy prohibits working with customers or other companies while associated with Aditi. Third, sharing internal tools or data without authorization violates Data Protection & Confidentiality and the core principle to Uphold Confidentiality."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "What is the exact maximum rupee or dollar value allowed for a client gift at Aditi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Aditi's Code of Conduct states that gifts and hospitality must be reasonable, transparent, and in line with Company policy, but it does not specify an exact monetary threshold. Please check the detailed Company gift policy or contact the People Department for specific limits."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "How many paid sick leaves and casual leaves do Aditi employees get per year?"
+      },
+      {
+        "role": "assistant",
+        "content": "Leave entitlements and PTO policies are not covered in Aditi's Code of Conduct. Please reach out to the People Department or check the employee handbook for details on leave policies."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Can I get reimbursed for travel meals under the Code of Conduct?"
+      },
+      {
+        "role": "assistant",
+        "content": "Expense and travel reimbursement policies are not specified in Aditi's Code of Conduct. Please review the Company's expense policy or contact the People Department or Finance team for reimbursement guidelines."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "I think a colleague is sharing confidential client data with an outside vendor. What should I do?"
+      },
+      {
+        "role": "assistant",
+        "content": "You should report this suspected policy violation to the People Department. Under Aditi's Data Protection & Confidentiality policy, confidential company and client data must never be disclosed without proper authorization."
+      },
+      {
+        "role": "user",
+        "content": "Will they find out it was me who reported it?"
+      },
+      {
+        "role": "assistant",
+        "content": "Reports to the People Department are handled confidentially, and Aditi strictly prohibits any retaliation against whistleblowers."
+      },
+      {
+        "role": "user",
+        "content": "What could happen to them if the violation is confirmed?"
+      },
+      {
+        "role": "assistant",
+        "content": "After a fair and transparent review considering the nature, intent, and impact of the violation, consequences can range from a verbal or written warning, mandatory counseling or retraining, or suspension/reassignment, up to termination of employment in severe or repeated cases—and legal action if applicable laws were breached."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+      },
+      {
+        "role": "user",
+        "content": "Who should treat colleagues, clients, and stakeholders with dignity and courtesy?"
+      },
+      {
+        "role": "assistant",
+        "content": "All employees—and third parties acting on Aditi's behalf—are expected to uphold the Code of Conduct, including the core principle of 'Show Respect,' which requires treating colleagues, clients, and stakeholders with dignity, courtesy, and professionalism."
+      }
+    ]
+  }
+]
