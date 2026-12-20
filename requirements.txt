@@ -1,0 +1,12 @@
+
+transformers
+datasets
+peft
+accelerate
+bitsandbytes
+safetensors
+sentencepiece
+psutil
+torchvision
+torchaudio
+torch
