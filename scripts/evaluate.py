@@ -6,6 +6,7 @@ This script generates answers using the original user
 questions compares them with expected answers.
 """
 
+
 import json
 import torch
 
@@ -60,7 +61,10 @@ print("Loading base model...")
 base_model = AutoModelForCausalLM.from_pretrained(
     BASE_MODEL,
     quantization_config=quant_config,
-    device_map={"": 0}
+    device_map={"": 0},
+    low_cpu_mem_usage=True,
+    use_kernels=False,
+    attn_implementation="sdpa"
 )
 
 print("Loading fine-tuned adapter...")

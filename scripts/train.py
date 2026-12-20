@@ -47,7 +47,7 @@ OUTPUT_DIR = "./outputs/llama-3.2-3b-aditi"
 
 FINAL_DIR = "outputs/final_adapter"
 
-MAX_LENGTH = 128
+MAX_LENGTH = 256
 
 EPOCHS = 2
 
@@ -65,6 +65,7 @@ LORA_DROPOUT = 0.05
 
 SEED = 42
 
+MAX_STEPS = 1
 
 # ==========================================
 # 2. CHECK CUDA
@@ -378,7 +379,9 @@ model = AutoModelForCausalLM.from_pretrained(
 
     device_map={"": 0},
 
-    low_cpu_mem_usage=True
+    low_cpu_mem_usage=True,
+    use_kernels=False,
+    attn_implementation="sdpa"
 
 )
 
@@ -450,7 +453,7 @@ data_collator = DataCollatorForSeq2Seq(
 
 training_args = TrainingArguments(
 
-    output_dir= "./outputs/llama-3.2-3b-aditi",
+    output_dir= "./outputs/llama-3.2-3b-company",
 
     num_train_epochs=EPOCHS,
 
@@ -461,6 +464,8 @@ training_args = TrainingArguments(
     gradient_accumulation_steps=GRADIENT_ACCUMULATION,
 
     learning_rate=LEARNING_RATE,
+
+    max_steps=MAX_STEPS,
 
     weight_decay=0.01,
 
