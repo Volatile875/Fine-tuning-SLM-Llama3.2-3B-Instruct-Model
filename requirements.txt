@@ -11,3 +11,5 @@ torchvision
 torchaudio
 torch
 triton
+fastapi
+uvicorn

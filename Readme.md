@@ -29,3 +29,21 @@ To explore the feasibility of fine-tuning domain-specific Large Language Models 
 - [Meta Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct)
 - [QLoRA Research Paper](https://arxiv.org/abs/2305.14314)
 - [Hugging Face PEFT](https://huggingface.co/docs/peft)
+## Chat App (FastAPI + HTML5/CSS)
+
+A responsive browser chat UI served by a FastAPI backend that loads the 4-bit base model plus `outputs/final_adapter` once at startup.
+
+```bash
+pip install -r requirements.txt
+python -m uvicorn app.server:app --port 8000
+```
+
+Open http://localhost:8000 (API docs at `/docs`).
+
+| Endpoint | Purpose |
+|---|---|
+| `GET /api/health` | model status (`loading` / `ready` / `error`) |
+| `POST /api/chat` | streaming (SSE) reply, token by token |
+| `POST /api/chat/sync` | non-streaming JSON reply |
+
+`python scripts/inference.py` gives a terminal chat for quick checks.
