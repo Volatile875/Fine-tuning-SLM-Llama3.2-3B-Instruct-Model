@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Company-specific HR Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Conversations">
+      <div class="sidebar-head">
+        <h2>Chats</h2>
+        <button id="newChat" class="btn">+ New</button>
+      </div>
+      <ul id="chatList" class="chat-list"></ul>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn" aria-label="Open chats">&#9776;</button>
+        <div class="title">
+          <h1>Company-specific HR Assistant</h1>
+          <span id="status" class="status">Connecting&hellip;</span>
+        </div>
+        <button id="clearBtn" class="icon-btn" aria-label="Delete this chat" title="Delete chat">&#128465;</button>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <div class="empty" id="empty">
+          <h2>Ask about NovaTech's HR policies</h2>
+          <div class="suggestions">
+            <button class="chip">What is the purpose of the Code of Conduct?</button>
+            <button class="chip">What should I do about a conflict of interest?</button>
+            <button class="chip">What are the core values expected of employees?</button>
+          </div>
+        </div>
+      </section>
+
+      <form id="form" class="composer">
+        <textarea id="input" rows="1" placeholder="Type your question…" aria-label="Message"></textarea>
+        <button id="send" class="send" type="submit" aria-label="Send">&#10148;</button>
+      </form>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
