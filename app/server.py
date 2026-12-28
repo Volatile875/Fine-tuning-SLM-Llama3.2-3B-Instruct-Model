@@ -1,4 +1,4 @@
-"""FastAPI server for the fine-tuned Llama 3.2 3B (Aditi HR assistant).
+"""FastAPI server for the fine-tuned Llama 3.2 3B (NovaTech HR assistant).
 
 Run from the repo root:
     python -m uvicorn app.server:app --port 8000
@@ -30,8 +30,8 @@ STATIC_DIR = Path(__file__).resolve().parent / "static"
 BASE_MODEL = "meta-llama/Llama-3.2-3B-Instruct"
 ADAPTER_PATH = str(ROOT / "outputs" / "final_adapter")
 SYSTEM_PROMPT = (
-    "You are Aditi's HR assistant. Answer questions accurately "
-    "based on Aditi's Code of Conduct."
+    "You are NovaTech's HR assistant. Answer questions accurately "
+    "based on NovaTech Solutions' HR policies."
 )
 MAX_PROMPT_TOKENS = 1024
 
@@ -72,7 +72,7 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="Aditi HR Assistant API", lifespan=lifespan)
+app = FastAPI(title="NovaTech HR Assistant API", lifespan=lifespan)
 
 
 class Message(BaseModel):
