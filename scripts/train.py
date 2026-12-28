@@ -43,7 +43,7 @@ MODEL_ID = "meta-llama/Llama-3.2-3B-Instruct"
 
 TRAIN_PATH = "dataset/train.json"
 
-OUTPUT_DIR = "./outputs/llama-3.2-3b-aditi"
+OUTPUT_DIR = "./outputs/llama-3.2-3b-company"
 
 FINAL_DIR = "outputs/final_adapter"
 
