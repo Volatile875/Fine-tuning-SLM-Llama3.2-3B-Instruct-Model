@@ -3,15 +3,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Can you briefly summarize the five core values or principles expected of every employee?"
+        "content": "How does earned leave accrual work?"
       },
       {
         "role": "assistant",
-        "content": "Every Aditi employee is expected to act with integrity (honesty, transparency, fairness), show respect to colleagues, clients, and stakeholders, uphold confidentiality for company and client data, comply with all applicable laws and policies, and promote a safe workplace by avoiding conduct harmful to health, safety, or wellbeing."
+        "content": "Earned leave (EL), also known as privilege leave, accrues at 1.25 days per month, totaling 15 days per year for full-time employees. Earned leave is meant for planned vacations and longer breaks, and requests should be submitted at least 7 days in advance through the HR portal for manager approval. Up to 10 unused earned leave days can be carried forward to the following year, and any leave beyond that is either encashed or lapses, depending on company policy at year-end. Earned leave can also be encashed upon resignation or retirement, subject to applicable tax rules. Plan your EL usage in coordination with your team to avoid workload conflicts."
       }
     ]
   },
@@ -19,15 +19,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "How should I handle a situation where my personal interest might conflict with my work duties?"
+        "content": "When are promotions typically decided?"
       },
       {
         "role": "assistant",
-        "content": "You should avoid situations where personal interests conflict with your company duties. If any potential conflict of interest arises, you must disclose it immediately."
+        "content": "Promotions at NovaTech Solutions are considered during the annual promotion cycle, typically aligned with the April review period, based on sustained high performance, demonstrated readiness for the next role level, and business need. Your manager nominates you for promotion consideration, supported by a case highlighting your achievements, expanded scope of responsibility, and feedback from stakeholders. Promotion decisions are reviewed by a calibration committee to ensure fairness and consistency across teams. While there's no fixed timeline for promotion eligibility, most employees are considered after 18-24 months in their current role, depending on performance and role complexity. Feedback is shared regardless of outcome."
       }
     ]
   },
@@ -35,15 +35,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "My brother's company is bidding to become a vendor for my team at Aditi. What should I do?"
+        "content": "What happens during the joining formalities process?"
       },
       {
         "role": "assistant",
-        "content": "This is a potential conflict of interest. Under Aditi's Workplace Conduct policy, you must avoid situations where personal interests conflict with your company duties and disclose any potential conflict immediately."
+        "content": "On your first day at NovaTech Solutions, you'll need to complete joining formalities including submission of original documents (educational certificates, ID proof, previous employment records), signing of employment agreements and NDAs, and setup of your company email, laptop, and access badge. Most of the documentation process, including bank account details and tax declarations, can be completed in advance through the pre-boarding portal to save time. HR will guide you through a welcome session covering policies, benefits enrollment, and introductions to your team. Please carry original documents along with photocopies for verification, as incomplete documentation may delay your system access."
       }
     ]
   },
@@ -51,15 +51,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "A former colleague asked me for an internal Aditi template containing client details. Is it okay to send it?"
+        "content": "Will I get notified once my leave is approved?"
       },
       {
         "role": "assistant",
-        "content": "No. Confidential company and client data must never be disclosed without proper authorization. Sharing internal documents containing client details would violate Aditi's Data Protection & Confidentiality policy."
+        "content": "All leave requests at NovaTech Solutions must be submitted through the HR portal, where they are routed to your direct manager for approval. Casual and sick leave are typically approved within 24 hours, while earned leave requests, especially for longer durations, may take up to 3 business days for approval due to workload planning. If your manager is unavailable, requests are automatically escalated to the next-level approver after 48 hours. You'll receive an email and portal notification once your leave is approved or rejected, along with any comments. Always ensure work handover notes are shared with your team before extended leave to maintain business continuity."
       }
     ]
   },
@@ -67,15 +67,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "A journalist reached out to me on LinkedIn for an official comment about Aditi. Can I respond on behalf of the company?"
+        "content": "Does the pay period start from the 1st of the month?"
       },
       {
         "role": "assistant",
-        "content": "No, unless you are officially authorized to do so. Under Aditi's Social Media & Public Communication policy, only authorized personnel may speak on behalf of the Company."
+        "content": "NovaTech Solutions follows a monthly salary cycle, with salaries credited to employees' bank accounts on the last working day of each month. The pay period runs from the 1st to the last day of the calendar month. If the scheduled pay date falls on a weekend or public holiday, salaries are disbursed on the preceding working day. Any changes to your bank account details should be updated in the HR/payroll portal at least 5 working days before the pay date to avoid delays. For payroll-related discrepancies, please raise a ticket with the payroll team within 7 days of receiving your payslip."
       }
     ]
   },
@@ -83,15 +83,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Who is allowed to speak publicly on behalf of Aditi?"
+        "content": "Will I meet other new employees during orientation?"
       },
       {
         "role": "assistant",
-        "content": "Only authorized personnel may speak on behalf of Aditi."
+        "content": "NovaTech Solutions conducts a structured orientation program for all new hires during their first week, covering company history, mission and values, organizational structure, key policies, and an introduction to benefits and tools used across teams. Orientation includes sessions led by HR, IT, and sometimes senior leadership, along with interactive activities to help you connect with fellow new joiners. You'll also be assigned a buddy or mentor from your team to help you settle in and answer day-to-day questions during your first month. Orientation materials, including policy documents and training videos, remain accessible on the internal learning portal for reference anytime."
       }
     ]
   },
@@ -99,15 +99,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Can I work for a competitor on a contract basis while employed at Aditi?"
+        "content": "Does the company support mental health initiatives?"
       },
       {
         "role": "assistant",
-        "content": "No. Aditi strictly expects employees to focus exclusively on their role at Aditi and avoid engaging in work with competitors, other companies, suppliers, or customers during their association with the organization."
+        "content": "NovaTech Solutions runs a comprehensive employee wellness program that includes free annual health check-ups, on-site or virtual yoga and fitness sessions twice a week, mental health webinars, and a subsidized gym membership program reimbursing up to INR 2,000 per month. We also organize quarterly wellness challenges with rewards to encourage healthy habits like step counts and hydration tracking. Employees can access these programs by registering through the wellness section of the HR portal. Participation is voluntary but highly encouraged, as we believe employee wellbeing directly contributes to a positive and productive work environment. New wellness initiatives are announced periodically via company-wide communications."
       }
     ]
   },
@@ -115,15 +115,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "I am worried my manager will retaliate if I report an unethical practice. Does Aditi protect whistleblowers?"
+        "content": "Am I protected from retaliation for raising a complaint?"
       },
       {
         "role": "assistant",
-        "content": "Yes. Aditi explicitly states that reports of suspected policy violations, unethical behavior, or illegal activities are handled confidentially, and retaliation against whistleblowers will not be tolerated. Aditi also maintains zero tolerance for retaliation under its Workplace Conduct standards."
+        "content": "NovaTech Solutions has a formal grievance redressal process to ensure employee concerns are heard and addressed fairly. Employees can raise workplace grievances, related to unfair treatment, policy disputes, or interpersonal issues, through the HR portal or by directly contacting their HR business partner. Grievances are typically acknowledged within 2 business days and investigated thoroughly, with a resolution or update provided within 15 business days. Confidentiality is maintained throughout the process to the extent possible, and employees are protected from retaliation for raising genuine concerns in good faith. If unsatisfied with the resolution, employees may escalate the matter to senior HR leadership for further review."
       }
     ]
   },
@@ -131,15 +131,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Does every mistake automatically result in being fired at Aditi?"
+        "content": "What paid time off am I entitled to as a full-time employee?"
       },
       {
         "role": "assistant",
-        "content": "No. Aditi believes in accountability, fairness, and the opportunity to learn from mistakes. Disciplinary responses depend on the nature, intent, and impact of the violation after a fair and transparent review, and can range from a verbal or written warning or mandatory counseling/retraining to suspension, reassignment, termination (in severe or repeated cases), or legal action if laws are breached."
+        "content": "NovaTech Solutions provides three types of paid leave for full-time employees: 12 casual leave (CL) days, 12 sick leave (SL) days, and 15 earned leave (EL) days per year, totaling 39 paid leave days annually. Casual and sick leave do not carry forward or get encashed, while up to 10 unused earned leave days can be carried forward to the next year. All leave should be requested through the HR portal, with advance notice required except in genuine emergencies. Speak with HR if you'd like a detailed breakdown of your current leave balance across all categories."
       }
     ]
   },
@@ -147,15 +147,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "What is Aditi's overall philosophy on handling policy violations?"
+        "content": "Who approves my travel request first?"
       },
       {
         "role": "assistant",
-        "content": "Aditi believes in accountability, fairness, and the opportunity to learn from mistakes, while treating violations of the Code, Company policies, or legal requirements with seriousness and objectivity. Every disciplinary decision is made after a fair and transparent review based on the nature, intent, and impact of the violation."
+        "content": "The travel approval workflow at NovaTech Solutions begins with submitting a travel request form on the portal, including destination, dates, purpose, and estimated cost, which routes automatically to your direct manager for approval. For international travel or trips exceeding INR 1,00,000 in estimated cost, an additional approval from the department head is required. Once approved, you'll receive a confirmation to proceed with booking through the corporate travel portal. Any changes to approved travel plans, such as extended stays or added destinations, require a fresh approval request. Emergency travel approvals can be expedited by directly contacting your manager and the travel desk simultaneously."
       }
     ]
   },
@@ -163,15 +163,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "A consultant working with my team shared confidential client data on social media without permission. Does our Code of Conduct cover this, and what should I do?"
+        "content": "Can personal expenses be included in a travel claim?"
       },
       {
         "role": "assistant",
-        "content": "Yes, this is covered by multiple sections of Aditi's Code of Conduct:\n1. Scope: The Code applies to third parties such as consultants acting on the Company's behalf.\n2. Data Protection & Confidentiality: Confidential company and client data must never be disclosed without proper authorization.\n3. Social Media & Public Communication: Online posting must follow Aditi's Social Media Policy, and only authorized personnel may speak on behalf of the Company.\n\nYou should report this suspected policy violation to the People Department, where it will be handled confidentially and without retaliation."
+        "content": "All business-related expenses incurred during travel, such as meals, local transport, and incidentals, should be submitted as expense claims through the finance portal within 15 days of trip completion. Each claim must include itemized receipts; expenses without valid receipts above INR 500 may not be reimbursed. Daily meal allowances (per diem) vary by city and are pre-defined in the travel policy, so actual expenses within this limit typically don't require individual receipts. Claims are reviewed by your manager and then processed by finance, with reimbursement credited within 10 business days of approval. Personal expenses mixed into business trips will not be reimbursed."
       }
     ]
   },
@@ -179,15 +179,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Can a remote employee take a second job with a client and share Aditi's internal tools to help them?"
+        "content": "What should I do if my account is compromised?"
       },
       {
         "role": "assistant",
-        "content": "No. First, the Code of Conduct applies to all employees regardless of location. Second, the Dual/Simultaneous Employment policy prohibits working with customers or other companies while associated with Aditi. Third, sharing internal tools or data without authorization violates Data Protection & Confidentiality and the core principle to Uphold Confidentiality."
+        "content": "NovaTech Solutions's password policy requires all employees to use strong passwords of at least 12 characters, combining uppercase and lowercase letters, numbers, and special characters, for all company systems and accounts. Passwords must be changed every 90 days, and reuse of the last 5 passwords is not permitted. Multi-factor authentication (MFA) is mandatory for accessing email, VPN, and critical business applications. Sharing passwords with colleagues, even for convenience, is strictly prohibited and considered a security violation. If you suspect your account has been compromised, immediately change your password and report the incident to the IT security team through the helpdesk portal."
       }
     ]
   },
@@ -195,15 +195,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "What is the exact maximum rupee or dollar value allowed for a client gift at Aditi?"
+        "content": "Can I shift my start time to 10 AM instead of 9:30?"
       },
       {
         "role": "assistant",
-        "content": "Aditi's Code of Conduct states that gifts and hospitality must be reasonable, transparent, and in line with Company policy, but it does not specify an exact monetary threshold. Please check the detailed Company gift policy or contact the People Department for specific limits."
+        "content": "NovaTech Solutions follows standard working hours of 9:30 AM to 6:30 PM, Monday through Friday, with a one-hour lunch break. Core collaboration hours, when all employees are expected to be online or in the office, are 11:00 AM to 4:00 PM. Some teams may follow flexible start times between 8:30 AM and 10:30 AM, subject to manager approval, as long as 8.5 working hours are completed daily. Please log your hours through the HR portal for accurate attendance tracking. If you need a permanent shift adjustment, submit a request to your manager and HR for review."
       }
     ]
   },
@@ -211,15 +211,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "How many paid sick leaves and casual leaves do Aditi employees get per year?"
+        "content": "Can I use my company laptop for personal tasks?"
       },
       {
         "role": "assistant",
-        "content": "Leave entitlements and PTO policies are not covered in Aditi's Code of Conduct. Please reach out to the People Department or check the employee handbook for details on leave policies."
+        "content": "Company-issued laptops and mobile devices are intended primarily for business use and must be used in compliance with NovaTech Solutions's Acceptable Use Policy, which prohibits installing unauthorized software, accessing prohibited websites, or using devices for illegal activities. Limited personal use is permitted as long as it doesn't interfere with work responsibilities or compromise security. All devices must have company-mandated security software, including antivirus and endpoint protection, which IT installs and manages remotely. Lost or stolen devices must be reported to IT immediately for remote wiping to protect company data. Personal devices used for work (BYOD) must be registered and comply with the mobile device management policy."
       }
     ]
   },
@@ -227,15 +227,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Can I get reimbursed for travel meals under the Code of Conduct?"
+        "content": "Can my notice period be extended by the company?"
       },
       {
         "role": "assistant",
-        "content": "Expense and travel reimbursement policies are not specified in Aditi's Code of Conduct. Please review the Company's expense policy or contact the People Department or Finance team for reimbursement guidelines."
+        "content": "The standard notice period at NovaTech Solutions is 60 days for employees who have completed probation, and 15 days for those still on probation, as specified in your employment agreement. During the notice period, you're expected to continue performing your regular duties, complete handover documentation, and support the transition of your responsibilities. If you wish to leave earlier than your notice period allows, you may request a reduced notice period or buyout option, subject to manager and HR approval, where the shortfall may be adjusted against your final settlement or paid by you. Extensions to the notice period are rare and only considered in exceptional business-critical situations."
       }
     ]
   },
@@ -243,31 +243,15 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "I think a colleague is sharing confidential client data with an outside vendor. What should I do?"
+        "content": "What is Form 16 and when will I receive it?"
       },
       {
         "role": "assistant",
-        "content": "You should report this suspected policy violation to the People Department. Under Aditi's Data Protection & Confidentiality policy, confidential company and client data must never be disclosed without proper authorization."
-      },
-      {
-        "role": "user",
-        "content": "Will they find out it was me who reported it?"
-      },
-      {
-        "role": "assistant",
-        "content": "Reports to the People Department are handled confidentially, and Aditi strictly prohibits any retaliation against whistleblowers."
-      },
-      {
-        "role": "user",
-        "content": "What could happen to them if the violation is confirmed?"
-      },
-      {
-        "role": "assistant",
-        "content": "After a fair and transparent review considering the nature, intent, and impact of the violation, consequences can range from a verbal or written warning, mandatory counseling or retraining, or suspension/reassignment, up to termination of employment in severe or repeated cases—and legal action if applicable laws were breached."
+        "content": "NovaTech Solutions deducts income tax at source (TDS) based on your declared tax regime and investment declarations, in compliance with applicable tax laws. Employees are required to submit investment proofs and tax-saving declarations through the payroll portal, typically during the declaration windows in April and January, to ensure accurate tax computation. Statutory deductions also include provident fund (PF) and professional tax, where applicable, based on your location and salary structure. Form 16 is issued annually, usually by June, summarizing your total tax deducted for the financial year. For personalized tax planning advice, we recommend consulting a certified tax professional."
       }
     ]
   },
@@ -275,15 +259,1791 @@
     "messages": [
       {
         "role": "system",
-        "content": "You are Aditi's HR assistant. Answer questions accurately based on Aditi's Code of Conduct."
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
       },
       {
         "role": "user",
-        "content": "Who should treat colleagues, clients, and stakeholders with dignity and courtesy?"
+        "content": "Does the company reimburse professional certifications?"
       },
       {
         "role": "assistant",
-        "content": "All employees—and third parties acting on Aditi's behalf—are expected to uphold the Code of Conduct, including the core principle of 'Show Respect,' which requires treating colleagues, clients, and stakeholders with dignity, courtesy, and professionalism."
+        "content": "NovaTech Solutions supports employees pursuing job-relevant professional certifications by reimbursing up to INR 30,000 per certification, subject to prior approval from your manager and successful completion. Eligible certifications include cloud platform credentials, project management certifications like PMP, and industry-specific qualifications relevant to your role. To request reimbursement, submit the certification proof and expense claim through the HR portal within 30 days of completion. Employees are generally required to remain with the company for at least 12 months after certification reimbursement, or repay a prorated amount if they resign earlier, as outlined in the certification sponsorship agreement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the interview process vary by role level?"
+      },
+      {
+        "role": "assistant",
+        "content": "The recruitment process at NovaTech Solutions typically involves 3-4 stages: an initial HR screening call, one or two technical or role-specific interview rounds, and a final round with the hiring manager or leadership. For technical roles, a coding assessment or case study may be included between the screening and interview stages. The entire process usually takes 2-3 weeks from application to offer, though timelines can vary based on role seniority and scheduling availability. Candidates receive feedback and next steps via email after each stage, coordinated by the talent acquisition team. We encourage candidates to ask questions about the role and team during interviews."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How are performance ratings determined?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts performance reviews on a bi-annual basis, in April and October, evaluating employees against their set goals, core competencies, and overall contribution to team and company objectives. The process includes a self-assessment, manager evaluation, and in many cases, peer or 360-degree feedback for a well-rounded view. Ratings range from 'Needs Improvement' to 'Outstanding' and directly influence salary revisions, bonuses, and promotion eligibility. Review discussions are conducted as structured one-on-one conversations between you and your manager, followed by formal documentation in the performance management system. Employees are encouraged to prepare examples of their achievements ahead of the review cycle."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I choose my own office days under the hybrid policy?"
+      },
+      {
+        "role": "assistant",
+        "content": "Our hybrid work model requires employees to be in the office 3 days a week (typically Tuesday, Wednesday, and Thursday) and allows remote work on the remaining 2 days. Specific in-office days may vary by team based on project or client requirements, as decided by your manager. Badge-in records at the office are used to confirm hybrid compliance. If you need to swap an in-office day for a valid reason, inform your manager in advance. The hybrid model is reviewed periodically by HR and leadership based on business needs and may be adjusted with prior notice to employees."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I add my parents to my health insurance?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides comprehensive group health insurance coverage for all full-time employees, with coverage extending to spouse, up to two dependent children, and parents, effective from your date of joining. The policy covers hospitalization, pre and post-hospitalization expenses, and cashless treatment at network hospitals, with a base sum insured of INR 5,00,000 per family, which can be topped up voluntarily at your own cost. Enrollment for dependents must be completed within 30 days of joining or a qualifying life event, such as marriage or childbirth. Insurance cards and policy details are shared via the benefits portal, and claims can be filed directly with the insurer or through HR for assistance."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I download my payslip for a loan application?"
+      },
+      {
+        "role": "assistant",
+        "content": "Payslips are generated and made available on the HR/payroll portal by the 2nd working day of each month, following salary disbursement. Your payslip includes a detailed breakdown of your gross salary, allowances, deductions such as taxes and provident fund, and net take-home pay. You can download payslips in PDF format at any time for personal records or loan/visa applications. If you notice any discrepancy in your payslip, such as incorrect deductions or missing allowances, please raise a query with the payroll team through the HR portal within 7 business days for prompt resolution."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Who do I contact for help with an insurance claim?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides comprehensive group health insurance coverage for all full-time employees, with coverage extending to spouse, up to two dependent children, and parents, effective from your date of joining. The policy covers hospitalization, pre and post-hospitalization expenses, and cashless treatment at network hospitals, with a base sum insured of INR 5,00,000 per family, which can be topped up voluntarily at your own cost. Enrollment for dependents must be completed within 30 days of joining or a qualifying life event, such as marriage or childbirth. Insurance cards and policy details are shared via the benefits portal, and claims can be filed directly with the insurer or through HR for assistance."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is earned leave encashable when I resign?"
+      },
+      {
+        "role": "assistant",
+        "content": "Earned leave (EL), also known as privilege leave, accrues at 1.25 days per month, totaling 15 days per year for full-time employees. Earned leave is meant for planned vacations and longer breaks, and requests should be submitted at least 7 days in advance through the HR portal for manager approval. Up to 10 unused earned leave days can be carried forward to the following year, and any leave beyond that is either encashed or lapses, depending on company policy at year-end. Earned leave can also be encashed upon resignation or retirement, subject to applicable tax rules. Plan your EL usage in coordination with your team to avoid workload conflicts."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there support for transitioning back to work after maternity leave?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers 26 weeks of paid maternity leave in accordance with applicable labor laws, available to female employees for up to two surviving children, and 12 weeks for the third child onward. Leave typically begins up to 8 weeks before the expected delivery date and can be planned with HR and your manager in advance. Employees are encouraged to notify HR at least 60 days before the anticipated leave start date to arrange work handover. The company also supports a flexible return-to-work transition, including options for hybrid arrangements during the first month back. Medical documentation from your healthcare provider is required to process the leave."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What happens if payday falls on a weekend?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions follows a monthly salary cycle, with salaries credited to employees' bank accounts on the last working day of each month. The pay period runs from the 1st to the last day of the calendar month. If the scheduled pay date falls on a weekend or public holiday, salaries are disbursed on the preceding working day. Any changes to your bank account details should be updated in the HR/payroll portal at least 5 working days before the pay date to avoid delays. For payroll-related discrepancies, please raise a ticket with the payroll team within 7 days of receiving your payslip."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Where can I find details of my incentive plan?"
+      },
+      {
+        "role": "assistant",
+        "content": "In addition to annual bonuses, NovaTech Solutions offers role-specific incentive programs, such as sales commissions, referral bonuses, and project completion incentives, designed to reward exceptional contributions throughout the year. Employee referral incentives range from a fixed amount paid after the referred candidate completes 3 months of successful employment. Spot incentives may also be awarded by managers for outstanding work on critical projects, subject to budget approval. Incentive structures vary by department and are detailed in your role-specific compensation letter or communicated by your manager. All incentive payouts are processed through payroll and are subject to standard tax deductions."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How is overtime compensated for hourly employees?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions discourages routine overtime and encourages efficient time management within standard working hours. However, for exempt-status employees required to work beyond standard hours due to critical project deadlines, compensatory time off may be granted with manager approval, in lieu of monetary compensation. Non-exempt employees, where applicable by role and local labor law, are eligible for overtime pay at 1.5 times their hourly rate for hours worked beyond 8 hours per day or 40 hours per week, with prior manager authorization. All overtime must be pre-approved and logged in the HR portal for accurate tracking and compensation processing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How long does the travel reimbursement process take?"
+      },
+      {
+        "role": "assistant",
+        "content": "Once your travel expense claim is submitted with all required receipts and documentation through the finance portal, it first goes to your manager for approval, typically within 3 business days. After manager approval, the finance team processes the reimbursement, crediting the amount directly to your registered bank account within 7-10 business days. You can track the status of your claim in real time through the portal, which shows stages like 'Submitted,' 'Manager Approved,' 'Finance Review,' and 'Paid.' For urgent reimbursement needs, such as large advance settlements, please flag the claim as priority and inform the finance team directly for expedited processing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does company performance affect my increment?"
+      },
+      {
+        "role": "assistant",
+        "content": "Salary revisions at NovaTech Solutions are typically processed once a year, in April, following the completion of performance reviews, and are directly linked to your performance rating, market benchmarking, and overall company performance. Increments can range based on rating tiers, with top performers receiving higher raises within the approved budget for that cycle. Off-cycle salary revisions may occur in specific cases, such as promotions, retention concerns, or significant role changes, subject to manager and HR approval. Revised compensation details are communicated through a formal letter accessible on the HR portal, along with an updated breakdown of your salary structure, typically effective from April 1st."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there a service commitment after certification reimbursement?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions supports employees pursuing job-relevant professional certifications by reimbursing up to INR 30,000 per certification, subject to prior approval from your manager and successful completion. Eligible certifications include cloud platform credentials, project management certifications like PMP, and industry-specific qualifications relevant to your role. To request reimbursement, submit the certification proof and expense claim through the HR portal within 30 days of completion. Employees are generally required to remain with the company for at least 12 months after certification reimbursement, or repay a prorated amount if they resign earlier, as outlined in the certification sponsorship agreement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the Code of Conduct apply to interactions with vendors?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions's Code of Conduct outlines the ethical and professional standards expected of every employee, covering areas such as integrity, respect for colleagues, conflict of interest disclosure, anti-bribery, and responsible use of company resources. All employees are required to review and acknowledge the Code of Conduct annually through the HR portal, and violations can result in disciplinary action ranging from a warning to termination, depending on severity. The code also outlines expectations around interactions with vendors, clients, and competitors to ensure fair business practices. If you're ever unsure whether an action aligns with the Code of Conduct, we encourage you to consult your manager, HR, or the Ethics team before proceeding."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What happens if a harassment complaint is proven true?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions maintains a zero-tolerance policy toward workplace harassment, including sexual harassment, bullying, and discrimination based on gender, race, religion, or any other protected characteristic. Employees who experience or witness harassment are encouraged to report it immediately to HR or through the confidential ethics hotline, without fear of retaliation. All complaints are investigated promptly and impartially by a designated Internal Committee (IC), typically within 90 days as mandated by law, with strict confidentiality maintained throughout. Substantiated cases result in appropriate disciplinary action, which may include termination. Employees are also required to complete mandatory anti-harassment training annually to foster a safe and respectful workplace."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Who confirms handover completion for the relieving letter?"
+      },
+      {
+        "role": "assistant",
+        "content": "A relieving letter, confirming that you have been formally released from your duties and have no pending obligations to NovaTech Solutions, is issued once your notice period is complete, all handover activities are confirmed by your manager, and company assets are returned. This is typically provided along with or shortly after your experience letter, within 7-10 business days of your last working day. The relieving letter is often required by your new employer as proof of a clean exit and is available for download through the HR portal. If your relieving letter is delayed due to pending clearances, HR will communicate the specific pending items so you can resolve them promptly."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is PF contribution mandatory for all employees?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions contributes to your Provident Fund (PF) at 12% of your basic salary, matched equally by the company, in line with statutory requirements, providing a long-term retirement savings vehicle. Employees may also opt for the National Pension Scheme (NPS) as an additional voluntary retirement benefit, with tax advantages under applicable sections of the Income Tax Act. Your PF account details and contribution statements are accessible through the EPFO portal, and HR can assist with UAN activation for new employees. Upon resignation or retirement, PF balances can be withdrawn or transferred to a new employer's account, subject to applicable rules and minimum service tenure."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What are the stages of the reimbursement process?"
+      },
+      {
+        "role": "assistant",
+        "content": "Once your travel expense claim is submitted with all required receipts and documentation through the finance portal, it first goes to your manager for approval, typically within 3 business days. After manager approval, the finance team processes the reimbursement, crediting the amount directly to your registered bank account within 7-10 business days. You can track the status of your claim in real time through the portal, which shows stages like 'Submitted,' 'Manager Approved,' 'Finance Review,' and 'Paid.' For urgent reimbursement needs, such as large advance settlements, please flag the claim as priority and inform the finance team directly for expedited processing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How often are goal progress check-ins held?"
+      },
+      {
+        "role": "assistant",
+        "content": "At the start of each performance cycle, employees at NovaTech Solutions set individual goals in collaboration with their manager, typically following the OKR (Objectives and Key Results) framework to ensure alignment with team and company priorities. Goals should be specific, measurable, and time-bound, and are documented in the performance management system for tracking throughout the cycle. Mid-cycle check-ins, usually monthly or quarterly, allow for progress discussions and goal adjustments if business priorities shift. It's recommended to have at least 3-5 key goals per cycle to maintain focus. Your manager is available to help refine goals that balance stretch targets with realistic expectations."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is my grievance kept confidential?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions has a formal grievance redressal process to ensure employee concerns are heard and addressed fairly. Employees can raise workplace grievances, related to unfair treatment, policy disputes, or interpersonal issues, through the HR portal or by directly contacting their HR business partner. Grievances are typically acknowledged within 2 business days and investigated thoroughly, with a resolution or update provided within 15 business days. Confidentiality is maintained throughout the process to the extent possible, and employees are protected from retaliation for raising genuine concerns in good faith. If unsatisfied with the resolution, employees may escalate the matter to senior HR leadership for further review."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How should I prepare for my performance review?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts performance reviews on a bi-annual basis, in April and October, evaluating employees against their set goals, core competencies, and overall contribution to team and company objectives. The process includes a self-assessment, manager evaluation, and in many cases, peer or 360-degree feedback for a well-rounded view. Ratings range from 'Needs Improvement' to 'Outstanding' and directly influence salary revisions, bonuses, and promotion eligibility. Review discussions are conducted as structured one-on-one conversations between you and your manager, followed by formal documentation in the performance management system. Employees are encouraged to prepare examples of their achievements ahead of the review cycle."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How much do I get for referring a candidate?"
+      },
+      {
+        "role": "assistant",
+        "content": "In addition to annual bonuses, NovaTech Solutions offers role-specific incentive programs, such as sales commissions, referral bonuses, and project completion incentives, designed to reward exceptional contributions throughout the year. Employee referral incentives range from a fixed amount paid after the referred candidate completes 3 months of successful employment. Spot incentives may also be awarded by managers for outstanding work on critical projects, subject to budget approval. Incentive structures vary by department and are detailed in your role-specific compensation letter or communicated by your manager. All incentive payouts are processed through payroll and are subject to standard tax deductions."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What could cause deductions in my final settlement?"
+      },
+      {
+        "role": "assistant",
+        "content": "Your final settlement, including pending salary, unused earned leave encashment, bonus (if applicable and pro-rated), and any pending reimbursements, is processed within 30-45 days of your last working day, after accounting for deductions such as notice period shortfall, unreturned company assets, or outstanding loans. The Full and Final (F&F) statement detailing all calculations is shared via email and available on the HR portal for your review before disbursement. Any discrepancies should be raised with the payroll team within 15 days of receiving the F&F statement. Please ensure all company assets, including laptop, ID card, and access badges, are returned promptly to avoid delays in settlement processing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How do I raise a dispute about my final settlement?"
+      },
+      {
+        "role": "assistant",
+        "content": "Your final settlement, including pending salary, unused earned leave encashment, bonus (if applicable and pro-rated), and any pending reimbursements, is processed within 30-45 days of your last working day, after accounting for deductions such as notice period shortfall, unreturned company assets, or outstanding loans. The Full and Final (F&F) statement detailing all calculations is shared via email and available on the HR portal for your review before disbursement. Any discrepancies should be raised with the payroll team within 15 days of receiving the F&F statement. Please ensure all company assets, including laptop, ID card, and access badges, are returned promptly to avoid delays in settlement processing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is the offer conditional on background verification?"
+      },
+      {
+        "role": "assistant",
+        "content": "Once a candidate successfully clears all interview rounds, NovaTech Solutions's talent acquisition team extends a formal offer letter via email, typically within 3-5 business days of the final interview. The offer letter includes details on role, compensation, benefits, joining date, and any conditions such as background verification. Candidates are generally given 5-7 days to review and accept the offer, though extensions can be discussed with the recruiter if needed. Salary negotiations, if any, should be discussed before formal acceptance. Upon acceptance, a digitally signed copy of the offer letter is required, followed by initiation of joining formalities and background verification."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I check the status of my background verification?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts background verification (BGV) for all new hires through a certified third-party agency, typically initiated after offer acceptance and completed within 2-3 weeks. The BGV process includes verification of educational qualifications, previous employment history, address proof, and criminal record checks where legally permitted. Candidates will receive a verification consent form and may be contacted directly by the agency for additional documents. While BGV runs in parallel with onboarding, any major discrepancies found could impact continued employment as per the terms outlined in your offer letter. You can check your BGV status by reaching out to HR or the verification agency directly."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is paternity leave separate from my casual leave balance?"
+      },
+      {
+        "role": "assistant",
+        "content": "Male employees at NovaTech Solutions are entitled to 2 weeks (10 working days) of paid paternity leave, which can be availed within 3 months of the child's birth or adoption. Paternity leave should be requested at least 30 days in advance where possible, or as soon as feasible in the case of early delivery, through the HR portal with supporting documentation such as the birth certificate or hospital records. This leave can be taken in a single block or split into two instances within the eligible window, subject to manager approval. Paternity leave is separate from casual and earned leave balances."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does orientation cover company policies and tools?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts a structured orientation program for all new hires during their first week, covering company history, mission and values, organizational structure, key policies, and an introduction to benefits and tools used across teams. Orientation includes sessions led by HR, IT, and sometimes senior leadership, along with interactive activities to help you connect with fellow new joiners. You'll also be assigned a buddy or mentor from your team to help you settle in and answer day-to-day questions during your first month. Orientation materials, including policy documents and training videos, remain accessible on the internal learning portal for reference anytime."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How do I get my experience letter after leaving?"
+      },
+      {
+        "role": "assistant",
+        "content": "Upon completion of the full and final settlement, NovaTech Solutions issues an experience letter confirming your tenure, designation, and employment dates, typically within 7-10 business days of your last working day or settlement completion, whichever is later. The experience letter is provided in a standard format and can be downloaded from the HR portal or requested via email from the HR helpdesk. If you need the letter to include specific details, such as key responsibilities or a performance summary, for a new job application, you may request a customized version, though this is subject to HR discretion and company policy. Duplicate copies can be requested anytime after your exit, even years later."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can HR help mediate a workplace conflict?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions encourages employees to address workplace conflicts directly and respectfully with the involved party as a first step, as many issues can be resolved through open communication. If direct resolution isn't possible or appropriate, employees can involve their manager or HR business partner to facilitate a structured conversation or mediation session. HR is trained to remain neutral and focus on finding constructive solutions that address the underlying issue while maintaining working relationships. For persistent or serious conflicts, formal mediation sessions can be scheduled, and outcomes are documented for future reference. Employees are never obligated to resolve conflicts alone and can seek HR support at any stage."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What happens after my travel request is approved?"
+      },
+      {
+        "role": "assistant",
+        "content": "The travel approval workflow at NovaTech Solutions begins with submitting a travel request form on the portal, including destination, dates, purpose, and estimated cost, which routes automatically to your direct manager for approval. For international travel or trips exceeding INR 1,00,000 in estimated cost, an additional approval from the department head is required. Once approved, you'll receive a confirmation to proceed with booking through the corporate travel portal. Any changes to approved travel plans, such as extended stays or added destinations, require a fresh approval request. Emergency travel approvals can be expedited by directly contacting your manager and the travel desk simultaneously."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there a daily meal allowance for travel?"
+      },
+      {
+        "role": "assistant",
+        "content": "All business-related expenses incurred during travel, such as meals, local transport, and incidentals, should be submitted as expense claims through the finance portal within 15 days of trip completion. Each claim must include itemized receipts; expenses without valid receipts above INR 500 may not be reimbursed. Daily meal allowances (per diem) vary by city and are pre-defined in the travel policy, so actual expenses within this limit typically don't require individual receipts. Claims are reviewed by your manager and then processed by finance, with reimbursement credited within 10 business days of approval. Personal expenses mixed into business trips will not be reimbursed."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Who approves my casual leave requests?"
+      },
+      {
+        "role": "assistant",
+        "content": "Employees at NovaTech Solutions are entitled to 12 casual leave (CL) days per calendar year, credited at 1 day per month. Casual leave can be used for short personal matters and should ideally be applied for at least 1 day in advance through the HR portal, except in genuine emergencies. A maximum of 3 consecutive CL days can be taken at a stretch; anything longer should be applied as earned leave. Unused casual leave does not carry forward to the next year and is not encashable. Please ensure your manager approves the leave request before your planned time off to avoid attendance discrepancies."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Will I get feedback after each interview stage?"
+      },
+      {
+        "role": "assistant",
+        "content": "The recruitment process at NovaTech Solutions typically involves 3-4 stages: an initial HR screening call, one or two technical or role-specific interview rounds, and a final round with the hiring manager or leadership. For technical roles, a coding assessment or case study may be included between the screening and interview stages. The entire process usually takes 2-3 weeks from application to offer, though timelines can vary based on role seniority and scheduling availability. Candidates receive feedback and next steps via email after each stage, coordinated by the talent acquisition team. We encourage candidates to ask questions about the role and team during interviews."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there an orientation on the first day?"
+      },
+      {
+        "role": "assistant",
+        "content": "On your first day at NovaTech Solutions, you'll need to complete joining formalities including submission of original documents (educational certificates, ID proof, previous employment records), signing of employment agreements and NDAs, and setup of your company email, laptop, and access badge. Most of the documentation process, including bank account details and tax declarations, can be completed in advance through the pre-boarding portal to save time. HR will guide you through a welcome session covering policies, benefits enrollment, and introductions to your team. Please carry original documents along with photocopies for verification, as incomplete documentation may delay your system access."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the company run phishing simulation tests?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts mandatory cybersecurity awareness training for all employees upon joining and annually thereafter, covering topics like phishing identification, safe browsing practices, and social engineering tactics. We also run periodic simulated phishing campaigns to help employees recognize and report suspicious emails; consistently falling for simulations may require additional targeted training. Employees are expected to report any suspicious emails, links, or requests for sensitive information immediately using the 'Report Phishing' button in your email client or by contacting the IT security helpdesk. Staying vigilant about cybersecurity is a shared responsibility, and proactive reporting helps protect both your data and the company's systems from potential threats."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is unpaid leave available to all employees?"
+      },
+      {
+        "role": "assistant",
+        "content": "Unpaid leave may be granted at NovaTech Solutions once an employee has exhausted their casual, sick, and earned leave balances, subject to manager and HR approval. Requests for unpaid leave should be submitted through the HR portal with a clear reason and expected duration, ideally at least 2 weeks in advance for planned circumstances. Unpaid leave exceeding 30 days may affect benefits continuity, such as insurance coverage, and will be communicated clearly by HR beforehand. Extended unpaid leave beyond 90 days requires senior leadership approval and may impact your employment status, so please discuss your specific situation with HR to understand all implications."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the payslip show tax deductions separately?"
+      },
+      {
+        "role": "assistant",
+        "content": "Payslips are generated and made available on the HR/payroll portal by the 2nd working day of each month, following salary disbursement. Your payslip includes a detailed breakdown of your gross salary, allowances, deductions such as taxes and provident fund, and net take-home pay. You can download payslips in PDF format at any time for personal records or loan/visa applications. If you notice any discrepancy in your payslip, such as incorrect deductions or missing allowances, please raise a query with the payroll team through the HR portal within 7 business days for prompt resolution."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need to return my laptop before getting a relieving letter?"
+      },
+      {
+        "role": "assistant",
+        "content": "A relieving letter, confirming that you have been formally released from your duties and have no pending obligations to NovaTech Solutions, is issued once your notice period is complete, all handover activities are confirmed by your manager, and company assets are returned. This is typically provided along with or shortly after your experience letter, within 7-10 business days of your last working day. The relieving letter is often required by your new employer as proof of a clean exit and is available for download through the HR portal. If your relieving letter is delayed due to pending clearances, HR will communicate the specific pending items so you can resolve them promptly."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Will poor attendance affect my pay or bonus?"
+      },
+      {
+        "role": "assistant",
+        "content": "Attendance is tracked daily through the HR portal, where you must clock in and out for each working day, including remote days. Employees are expected to maintain at least 95% attendance monthly, excluding approved leaves. Three or more unexplained absences in a month may trigger an HR review and could affect your attendance-linked incentives. If you're running late or unable to log in, please inform your manager as soon as possible. Repeated attendance issues without valid reasons may lead to disciplinary action as per the Employee Code of Conduct. Attendance records are also used for payroll and leave reconciliation purposes."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I report ethical concerns anonymously?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions maintains a confidential Ethics Hotline, accessible via phone or an online portal, where employees can report concerns about fraud, corruption, conflicts of interest, or violations of the Code of Conduct, including the option to report anonymously. All reports are reviewed by the Ethics and Compliance team, with investigations typically completed within 30-45 days depending on complexity. Employees who report concerns in good faith are protected from retaliation under our whistleblower protection policy, even if the investigation doesn't substantiate the claim. We encourage employees to speak up about any ethical concerns, as maintaining integrity and trust is fundamental to our workplace culture and long-term success."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Are there internal knowledge-sharing sessions?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides employees access to an internal Learning Management System (LMS) featuring a curated library of courses on technical skills, leadership, communication, and compliance topics, along with subscriptions to platforms like LinkedIn Learning and Coursera for Business. Employees can browse and enroll in courses at their own pace, with completion tracked automatically for your learning profile. Department-specific resources, including internal wikis, recorded knowledge-sharing sessions, and best-practice guides, are also available on the intranet. Managers may recommend specific courses aligned with your development goals during performance discussions. New resources are added quarterly based on employee feedback and emerging skill needs."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What should I do if I receive a suspicious email?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts mandatory cybersecurity awareness training for all employees upon joining and annually thereafter, covering topics like phishing identification, safe browsing practices, and social engineering tactics. We also run periodic simulated phishing campaigns to help employees recognize and report suspicious emails; consistently falling for simulations may require additional targeted training. Employees are expected to report any suspicious emails, links, or requests for sensitive information immediately using the 'Report Phishing' button in your email client or by contacting the IT security helpdesk. Staying vigilant about cybersecurity is a shared responsibility, and proactive reporting helps protect both your data and the company's systems from potential threats."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How often are new learning resources added?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides employees access to an internal Learning Management System (LMS) featuring a curated library of courses on technical skills, leadership, communication, and compliance topics, along with subscriptions to platforms like LinkedIn Learning and Coursera for Business. Employees can browse and enroll in courses at their own pace, with completion tracked automatically for your learning profile. Department-specific resources, including internal wikis, recorded knowledge-sharing sessions, and best-practice guides, are also available on the intranet. Managers may recommend specific courses aligned with your development goals during performance discussions. New resources are added quarterly based on employee feedback and emerging skill needs."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How many sick leaves am I entitled to annually?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides 12 sick leave (SL) days per year to all full-time employees, credited monthly. Sick leave should be reported to your manager as early as possible, ideally before your shift begins, via email or the HR portal. For sick leave exceeding 2 consecutive days, a medical certificate from a registered practitioner is required upon return. Sick leave cannot be combined with casual leave to extend a vacation. Unused sick leave does not carry forward or get encashed at year-end. If you're dealing with a prolonged illness, please speak with HR about additional options, including unpaid leave or short-term disability support."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is HR involved in the PIP process?"
+      },
+      {
+        "role": "assistant",
+        "content": "A Performance Improvement Plan (PIP) may be initiated when an employee's performance consistently falls below expectations despite regular feedback and support. The PIP process at NovaTech Solutions typically spans 60-90 days, during which clear, measurable improvement goals are defined collaboratively between the employee and manager, with regular check-ins (usually bi-weekly) to track progress. HR is involved throughout to ensure fairness and provide additional resources or training if needed. Successful completion of a PIP results in continued employment with regular performance monitoring, while failure to meet the defined goals may lead to further action, including possible termination, as outlined in company policy."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is harassment reporting confidential?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions maintains a zero-tolerance policy toward workplace harassment, including sexual harassment, bullying, and discrimination based on gender, race, religion, or any other protected characteristic. Employees who experience or witness harassment are encouraged to report it immediately to HR or through the confidential ethics hotline, without fear of retaliation. All complaints are investigated promptly and impartially by a designated Internal Committee (IC), typically within 90 days as mandated by law, with strict confidentiality maintained throughout. Substantiated cases result in appropriate disciplinary action, which may include termination. Employees are also required to complete mandatory anti-harassment training annually to foster a safe and respectful workplace."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How much time do I have to accept an offer?"
+      },
+      {
+        "role": "assistant",
+        "content": "Once a candidate successfully clears all interview rounds, NovaTech Solutions's talent acquisition team extends a formal offer letter via email, typically within 3-5 business days of the final interview. The offer letter includes details on role, compensation, benefits, joining date, and any conditions such as background verification. Candidates are generally given 5-7 days to review and accept the offer, though extensions can be discussed with the recruiter if needed. Salary negotiations, if any, should be discussed before formal acceptance. Upon acceptance, a digitally signed copy of the offer letter is required, followed by initiation of joining formalities and background verification."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is dental care covered under my health benefits?"
+      },
+      {
+        "role": "assistant",
+        "content": "Dental coverage is included as part of NovaTech Solutions's broader health benefits package for full-time employees, covering routine check-ups, cleanings, and basic procedures like fillings up to a defined annual limit of INR 15,000 per employee. Major dental procedures such as root canals or orthodontics may be partially covered, subject to policy terms, and typically require pre-authorization from the insurer. To use dental benefits, visit a network dental provider for cashless service, or pay upfront and submit a reimbursement claim through the benefits portal within 60 days of treatment. Dental coverage does not currently extend to dependents unless opted for during open enrollment."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What does the company expect regarding confidential information?"
+      },
+      {
+        "role": "assistant",
+        "content": "Every employee at NovaTech Solutions is responsible for performing their assigned duties diligently, meeting deadlines, and maintaining quality standards in their work. This includes staying updated on company policies, completing mandatory training on time, safeguarding company assets and confidential information, and reporting any policy violations or safety concerns to HR. Employees must also keep their personal information, such as address and emergency contacts, updated in the HR portal. Collaboration, punctuality, and adherence to the code of conduct are core expectations. Ultimately, employees are expected to act with integrity and contribute positively to a respectful, productive workplace culture."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is antivirus software mandatory on company devices?"
+      },
+      {
+        "role": "assistant",
+        "content": "Company-issued laptops and mobile devices are intended primarily for business use and must be used in compliance with NovaTech Solutions's Acceptable Use Policy, which prohibits installing unauthorized software, accessing prohibited websites, or using devices for illegal activities. Limited personal use is permitted as long as it doesn't interfere with work responsibilities or compromise security. All devices must have company-mandated security software, including antivirus and endpoint protection, which IT installs and manages remotely. Lost or stolen devices must be reported to IT immediately for remote wiping to protect company data. Personal devices used for work (BYOD) must be registered and comply with the mobile device management policy."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I work from home permanently?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions supports remote work as part of its hybrid model. Employees may work remotely on designated days, provided they have a stable internet connection, a distraction-free workspace, and remain reachable during core hours (11 AM–4 PM). Remote work requests outside the standard hybrid schedule, such as extended remote periods due to relocation or personal circumstances, require manager and HR approval and are evaluated case by case. All company data security policies apply equally to remote work. Employees are expected to attend mandatory in-person meetings, team offsites, and client visits regardless of their remote work arrangement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How do I book travel for a business trip?"
+      },
+      {
+        "role": "assistant",
+        "content": "For business travel, NovaTech Solutions employees should book flights, hotels, and ground transportation through the approved corporate travel portal at least 5-7 days in advance where possible, to secure better rates and ensure policy compliance. Travel class and hotel category are determined by employee grade level, as outlined in the travel policy document. All domestic and international travel requires prior approval from your manager, submitted through the travel request form, including trip purpose and estimated budget. Employees traveling internationally should also coordinate with HR regarding visa assistance and travel insurance, which is provided by the company for all business trips."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there a cap on internet reimbursement?"
+      },
+      {
+        "role": "assistant",
+        "content": "Eligible business-related expenses, such as internet bills for remote work, mobile phone usage, and approved client entertainment costs, can be reimbursed through the HR/finance portal. To claim reimbursement, submit original receipts along with a completed expense form within 30 days of incurring the expense. Reimbursement requests are reviewed by your manager and processed by the finance team within 10 business days of approval, credited directly to your registered bank account. Certain reimbursements, like internet allowances, may have monthly caps as defined in your compensation structure. Please retain all receipts, as claims without valid proof of expense cannot be processed."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need original receipts for reimbursement?"
+      },
+      {
+        "role": "assistant",
+        "content": "Eligible business-related expenses, such as internet bills for remote work, mobile phone usage, and approved client entertainment costs, can be reimbursed through the HR/finance portal. To claim reimbursement, submit original receipts along with a completed expense form within 30 days of incurring the expense. Reimbursement requests are reviewed by your manager and processed by the finance team within 10 business days of approval, credited directly to your registered bank account. Certain reimbursements, like internet allowances, may have monthly caps as defined in your compensation structure. Please retain all receipts, as claims without valid proof of expense cannot be processed."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is my feedback in the exit interview kept confidential?"
+      },
+      {
+        "role": "assistant",
+        "content": "As part of the offboarding process, HR schedules an exit interview with departing employees, typically during the last week of employment, either in person or via video call. This confidential conversation covers your reasons for leaving, feedback on your role, manager, team dynamics, and overall employee experience, and is used to identify areas for organizational improvement. Participation is voluntary but strongly encouraged, as your honest feedback genuinely helps shape better policies and practices. Exit interview responses are kept confidential and are typically shared with leadership only in aggregate or anonymized form, not attributed to individual employees, unless you explicitly consent otherwise."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there a code of behavior I need to follow at work?"
+      },
+      {
+        "role": "assistant",
+        "content": "All employees at NovaTech Solutions are expected to maintain professional and respectful behavior in the workplace, treating colleagues, clients, and visitors with courtesy. This includes punctuality for meetings, maintaining a clean and organized workspace, using inside voices in open areas, and respecting shared resources like meeting rooms and pantries. Personal conflicts should never be brought into professional interactions. Use of offensive language, discriminatory remarks, or disruptive behavior is strictly prohibited and may result in disciplinary action. Employees should also be mindful of noise levels during calls and use designated areas for personal phone conversations to avoid disturbing colleagues."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the code address conflicts of interest?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions's Code of Conduct outlines the ethical and professional standards expected of every employee, covering areas such as integrity, respect for colleagues, conflict of interest disclosure, anti-bribery, and responsible use of company resources. All employees are required to review and acknowledge the Code of Conduct annually through the HR portal, and violations can result in disciplinary action ranging from a warning to termination, depending on severity. The code also outlines expectations around interactions with vendors, clients, and competitors to ensure fair business practices. If you're ever unsure whether an action aligns with the Code of Conduct, we encourage you to consult your manager, HR, or the Ethics team before proceeding."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can my probation period be extended?"
+      },
+      {
+        "role": "assistant",
+        "content": "New employees at NovaTech Solutions undergo a probation period of 3 months from their date of joining, during which performance, conduct, and cultural fit are evaluated. During probation, employees are entitled to prorated leave benefits, though certain benefits like bonuses may not yet apply. Your manager will conduct a formal probation review around the 75-day mark, providing feedback and confirming successful completion, extension (up to 3 additional months if needed), or in rare cases, termination of employment. Upon successful confirmation, you'll receive a confirmation letter and become eligible for full benefits. Notice periods during probation are typically shorter than for confirmed employees."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How should I handle a conflict with a coworker?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions encourages employees to address workplace conflicts directly and respectfully with the involved party as a first step, as many issues can be resolved through open communication. If direct resolution isn't possible or appropriate, employees can involve their manager or HR business partner to facilitate a structured conversation or mediation session. HR is trained to remain neutral and focus on finding constructive solutions that address the underlying issue while maintaining working relationships. For persistent or serious conflicts, formal mediation sessions can be scheduled, and outcomes are documented for future reference. Employees are never obligated to resolve conflicts alone and can seek HR support at any stage."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Am I eligible for a bonus if I joined recently?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers an annual performance bonus, typically paid in April following the completion of the fiscal year-end performance review cycle. Bonus amounts are determined based on individual performance ratings, team achievements, and overall company performance, and can range from 5% to 20% of your annual base salary depending on your role and rating. Employees must have completed at least 6 months of service and be actively employed on the disbursement date to be eligible. Bonuses are subject to applicable tax deductions. Specific bonus criteria and targets are communicated by your manager during goal-setting discussions at the start of each cycle."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Are remote employees expected to attend in-office events?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions supports remote work as part of its hybrid model. Employees may work remotely on designated days, provided they have a stable internet connection, a distraction-free workspace, and remain reachable during core hours (11 AM–4 PM). Remote work requests outside the standard hybrid schedule, such as extended remote periods due to relocation or personal circumstances, require manager and HR approval and are evaluated case by case. All company data security policies apply equally to remote work. Employees are expected to attend mandatory in-person meetings, team offsites, and client visits regardless of their remote work arrangement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How many free counseling sessions can I use through EAP?"
+      },
+      {
+        "role": "assistant",
+        "content": "The Employee Assistance Program (EAP) at NovaTech Solutions provides free, confidential counseling support for personal, emotional, financial, or work-related challenges, available to all employees and their immediate family members. You can access up to 6 counseling sessions per year with licensed professionals, available via phone, video call, or in-person, depending on your location. The EAP also offers resources on stress management, financial planning, legal consultations, and family support. All conversations are strictly confidential and not shared with the company or your manager. To access the EAP, contact the dedicated helpline number listed on the benefits portal, available 24/7."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need my manager's approval to apply internally?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions encourages employees to take ownership of their career growth through Individual Development Plans (IDPs) created collaboratively with their manager during performance discussions. IDPs outline short and long-term career goals, skill gaps, and specific development actions such as training, stretch projects, or mentorship. Internal mobility is actively encouraged, employees who have been in their current role for at least 12 months can apply for internal job postings without needing prior manager approval to apply, though a conversation is recommended. HR also facilitates periodic career conversations and skip-level meetings to help employees explore growth paths aligned with both personal aspirations and business needs."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What happens to my PF when I resign?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions contributes to your Provident Fund (PF) at 12% of your basic salary, matched equally by the company, in line with statutory requirements, providing a long-term retirement savings vehicle. Employees may also opt for the National Pension Scheme (NPS) as an additional voluntary retirement benefit, with tax advantages under applicable sections of the Income Tax Act. Your PF account details and contribution statements are accessible through the EPFO portal, and HR can assist with UAN activation for new employees. Upon resignation or retirement, PF balances can be withdrawn or transferred to a new employer's account, subject to applicable rules and minimum service tenure."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How long does an ethics investigation take?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions maintains a confidential Ethics Hotline, accessible via phone or an online portal, where employees can report concerns about fraud, corruption, conflicts of interest, or violations of the Code of Conduct, including the option to report anonymously. All reports are reviewed by the Ethics and Compliance team, with investigations typically completed within 30-45 days depending on complexity. Employees who report concerns in good faith are protected from retaliation under our whistleblower protection policy, even if the investigation doesn't substantiate the claim. We encourage employees to speak up about any ethical concerns, as maintaining integrity and trust is fundamental to our workplace culture and long-term success."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How many casual leaves do I get per year?"
+      },
+      {
+        "role": "assistant",
+        "content": "Employees at NovaTech Solutions are entitled to 12 casual leave (CL) days per calendar year, credited at 1 day per month. Casual leave can be used for short personal matters and should ideally be applied for at least 1 day in advance through the HR portal, except in genuine emergencies. A maximum of 3 consecutive CL days can be taken at a stretch; anything longer should be applied as earned leave. Unused casual leave does not carry forward to the next year and is not encashable. Please ensure your manager approves the leave request before your planned time off to avoid attendance discrepancies."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need a medical certificate for sick leave?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides 12 sick leave (SL) days per year to all full-time employees, credited monthly. Sick leave should be reported to your manager as early as possible, ideally before your shift begins, via email or the HR portal. For sick leave exceeding 2 consecutive days, a medical certificate from a registered practitioner is required upon return. Sick leave cannot be combined with casual leave to extend a vacation. Unused sick leave does not carry forward or get encashed at year-end. If you're dealing with a prolonged illness, please speak with HR about additional options, including unpaid leave or short-term disability support."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How do I claim my vision benefit?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers vision benefits as part of the wellness package, covering annual eye check-ups and providing an allowance of up to INR 5,000 per year toward prescription eyeglasses or contact lenses. Employees can claim this benefit by submitting receipts from an optometrist or optical store through the benefits portal, with reimbursement typically processed within 10 business days. Vision correction surgeries like LASIK are not covered under standard vision benefits but may be partially claimable under the health insurance policy depending on medical necessity, subject to insurer approval. Vision coverage applies to the employee only and does not extend to dependents."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does vision coverage include an annual eye exam?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers vision benefits as part of the wellness package, covering annual eye check-ups and providing an allowance of up to INR 5,000 per year toward prescription eyeglasses or contact lenses. Employees can claim this benefit by submitting receipts from an optometrist or optical store through the benefits portal, with reimbursement typically processed within 10 business days. Vision correction surgeries like LASIK are not covered under standard vision benefits but may be partially claimable under the health insurance policy depending on medical necessity, subject to insurer approval. Vision coverage applies to the employee only and does not extend to dependents."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What's the overtime pay rate?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions discourages routine overtime and encourages efficient time management within standard working hours. However, for exempt-status employees required to work beyond standard hours due to critical project deadlines, compensatory time off may be granted with manager approval, in lieu of monetary compensation. Non-exempt employees, where applicable by role and local labor law, are eligible for overtime pay at 1.5 times their hourly rate for hours worked beyond 8 hours per day or 40 hours per week, with prior manager authorization. All overtime must be pre-approved and logged in the HR portal for accurate tracking and compensation processing."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What documents are needed to apply for maternity leave?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers 26 weeks of paid maternity leave in accordance with applicable labor laws, available to female employees for up to two surviving children, and 12 weeks for the third child onward. Leave typically begins up to 8 weeks before the expected delivery date and can be planned with HR and your manager in advance. Employees are encouraged to notify HR at least 60 days before the anticipated leave start date to arrange work handover. The company also supports a flexible return-to-work transition, including options for hybrid arrangements during the first month back. Medical documentation from your healthcare provider is required to process the leave."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the confidentiality agreement apply after termination?"
+      },
+      {
+        "role": "assistant",
+        "content": "As part of your employment at NovaTech Solutions, you are required to sign a Non-Disclosure Agreement (NDA) and confidentiality agreement during onboarding, which remains in effect during your employment and for a specified period after you leave the company, typically 2 years. This agreement covers proprietary business information, client data, trade secrets, and intellectual property you may access during your role. Violating confidentiality obligations, whether intentional or accidental, can result in disciplinary action, including termination, and may carry legal consequences. If you're unsure whether specific information is confidential, it's best to treat it as such and consult your manager or the legal team for clarification."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How is employee accountability defined at the company?"
+      },
+      {
+        "role": "assistant",
+        "content": "Every employee at NovaTech Solutions is responsible for performing their assigned duties diligently, meeting deadlines, and maintaining quality standards in their work. This includes staying updated on company policies, completing mandatory training on time, safeguarding company assets and confidential information, and reporting any policy violations or safety concerns to HR. Employees must also keep their personal information, such as address and emergency contacts, updated in the HR portal. Collaboration, punctuality, and adherence to the code of conduct are core expectations. Ultimately, employees are expected to act with integrity and contribute positively to a respectful, productive workplace culture."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is leave approved automatically or does someone review it?"
+      },
+      {
+        "role": "assistant",
+        "content": "All leave requests at NovaTech Solutions must be submitted through the HR portal, where they are routed to your direct manager for approval. Casual and sick leave are typically approved within 24 hours, while earned leave requests, especially for longer durations, may take up to 3 business days for approval due to workload planning. If your manager is unavailable, requests are automatically escalated to the next-level approver after 48 hours. You'll receive an email and portal notification once your leave is approved or rejected, along with any comments. Always ensure work handover notes are shared with your team before extended leave to maintain business continuity."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What benefits am I eligible for during probation?"
+      },
+      {
+        "role": "assistant",
+        "content": "New employees at NovaTech Solutions undergo a probation period of 3 months from their date of joining, during which performance, conduct, and cultural fit are evaluated. During probation, employees are entitled to prorated leave benefits, though certain benefits like bonuses may not yet apply. Your manager will conduct a formal probation review around the 75-day mark, providing feedback and confirming successful completion, extension (up to 3 additional months if needed), or in rare cases, termination of employment. Upon successful confirmation, you'll receive a confirmation letter and become eligible for full benefits. Notice periods during probation are typically shorter than for confirmed employees."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is training mandatory for new employees?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers a range of training programs including technical skill-building workshops, leadership development courses, and soft-skills training, delivered through both instructor-led sessions and self-paced online modules. New employees complete mandatory onboarding training within their first 30 days, covering company policies, compliance, and role-specific tools. Additional training nominations can be made by employees or managers based on identified skill gaps or career aspirations, subject to budget approval for external programs. Training completion and certifications are tracked through the internal Learning Management System (LMS), and employees are encouraged to dedicate at least 20 hours per quarter to professional development activities."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there a discussion with HR after I resign?"
+      },
+      {
+        "role": "assistant",
+        "content": "To resign from NovaTech Solutions, submit your resignation letter through the HR portal, clearly stating your intended last working day, and inform your manager directly as a courtesy before or alongside the formal submission. Once submitted, your manager and HR will schedule a discussion to understand your decision and discuss the notice period and transition plan. You'll receive an acknowledgment email confirming your resignation and last working day within 2 business days. It's recommended to begin knowledge transfer and handover documentation as soon as your resignation is accepted, in coordination with your manager, to ensure a smooth transition for your team and replacement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What if I'm late to work occasionally?"
+      },
+      {
+        "role": "assistant",
+        "content": "Attendance is tracked daily through the HR portal, where you must clock in and out for each working day, including remote days. Employees are expected to maintain at least 95% attendance monthly, excluding approved leaves. Three or more unexplained absences in a month may trigger an HR review and could affect your attendance-linked incentives. If you're running late or unable to log in, please inform your manager as soon as possible. Repeated attendance issues without valid reasons may lead to disciplinary action as per the Employee Code of Conduct. Attendance records are also used for payroll and leave reconciliation purposes."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is there a minimum tenure required before promotion?"
+      },
+      {
+        "role": "assistant",
+        "content": "Promotions at NovaTech Solutions are considered during the annual promotion cycle, typically aligned with the April review period, based on sustained high performance, demonstrated readiness for the next role level, and business need. Your manager nominates you for promotion consideration, supported by a case highlighting your achievements, expanded scope of responsibility, and feedback from stakeholders. Promotion decisions are reviewed by a calibration committee to ensure fairness and consistency across teams. While there's no fixed timeline for promotion eligibility, most employees are considered after 18-24 months in their current role, depending on performance and role complexity. Feedback is shared regardless of outcome."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can you break down all the paid leave types I have?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides three types of paid leave for full-time employees: 12 casual leave (CL) days, 12 sick leave (SL) days, and 15 earned leave (EL) days per year, totaling 39 paid leave days annually. Casual and sick leave do not carry forward or get encashed, while up to 10 unused earned leave days can be carried forward to the next year. All leave should be requested through the HR portal, with advance notice required except in genuine emergencies. Speak with HR if you'd like a detailed breakdown of your current leave balance across all categories."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What support does HR offer during bereavement?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides 5 working days of paid bereavement leave in the event of the death of an immediate family member, including spouse, parents, children, or siblings. For extended family members, employees may take up to 2 days of bereavement leave, or use casual/earned leave for additional time as needed. Bereavement leave can be applied retroactively through the HR portal or communicated verbally to your manager, with formal documentation submitted upon return. Our HR team is also available to connect employees with the Employee Assistance Program for grief counseling support during this difficult time. Please reach out to HR directly if you need flexibility beyond the standard allowance."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is notice period buyout approved automatically?"
+      },
+      {
+        "role": "assistant",
+        "content": "The standard notice period at NovaTech Solutions is 60 days for employees who have completed probation, and 15 days for those still on probation, as specified in your employment agreement. During the notice period, you're expected to continue performing your regular duties, complete handover documentation, and support the transition of your responsibilities. If you wish to leave earlier than your notice period allows, you may request a reduced notice period or buyout option, subject to manager and HR approval, where the shortfall may be adjusted against your final settlement or paid by you. Extensions to the notice period are rare and only considered in exceptional business-critical situations."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How do I report a data breach?"
+      },
+      {
+        "role": "assistant",
+        "content": "All employees at NovaTech Solutions are responsible for protecting confidential company and customer data in accordance with our data security policy. This includes storing sensitive files only on approved company systems (never personal cloud storage or USB drives), encrypting sensitive data during transmission, and following the principle of least privilege when accessing systems and data. Employees must not share confidential information via unsecured channels like personal email or public messaging apps. Any suspected data breach or accidental data exposure must be reported to the IT security team within 24 hours through the incident reporting portal. Regular data security training is mandatory for all employees, typically completed annually."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How long does it take to receive an experience letter?"
+      },
+      {
+        "role": "assistant",
+        "content": "Upon completion of the full and final settlement, NovaTech Solutions issues an experience letter confirming your tenure, designation, and employment dates, typically within 7-10 business days of your last working day or settlement completion, whichever is later. The experience letter is provided in a standard format and can be downloaded from the HR portal or requested via email from the HR helpdesk. If you need the letter to include specific details, such as key responsibilities or a performance summary, for a new job application, you may request a customized version, though this is subject to HR discretion and company policy. Duplicate copies can be requested anytime after your exit, even years later."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the company help with tax planning?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions deducts income tax at source (TDS) based on your declared tax regime and investment declarations, in compliance with applicable tax laws. Employees are required to submit investment proofs and tax-saving declarations through the payroll portal, typically during the declaration windows in April and January, to ensure accurate tax computation. Statutory deductions also include provident fund (PF) and professional tax, where applicable, based on your location and salary structure. Form 16 is issued annually, usually by June, summarizing your total tax deducted for the financial year. For personalized tax planning advice, we recommend consulting a certified tax professional."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What does 'least privilege' access mean?"
+      },
+      {
+        "role": "assistant",
+        "content": "All employees at NovaTech Solutions are responsible for protecting confidential company and customer data in accordance with our data security policy. This includes storing sensitive files only on approved company systems (never personal cloud storage or USB drives), encrypting sensitive data during transmission, and following the principle of least privilege when accessing systems and data. Employees must not share confidential information via unsecured channels like personal email or public messaging apps. Any suspected data breach or accidental data exposure must be reported to the IT security team within 24 hours through the incident reporting portal. Regular data security training is mandatory for all employees, typically completed annually."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need permission to swap my office day?"
+      },
+      {
+        "role": "assistant",
+        "content": "Our hybrid work model requires employees to be in the office 3 days a week (typically Tuesday, Wednesday, and Thursday) and allows remote work on the remaining 2 days. Specific in-office days may vary by team based on project or client requirements, as decided by your manager. Badge-in records at the office are used to confirm hybrid compliance. If you need to swap an in-office day for a valid reason, inform your manager in advance. The hybrid model is reviewed periodically by HR and leadership based on business needs and may be adjusted with prior notice to employees."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Who can I ask if I'm unsure about confidential information?"
+      },
+      {
+        "role": "assistant",
+        "content": "As part of your employment at NovaTech Solutions, you are required to sign a Non-Disclosure Agreement (NDA) and confidentiality agreement during onboarding, which remains in effect during your employment and for a specified period after you leave the company, typically 2 years. This agreement covers proprietary business information, client data, trade secrets, and intellectual property you may access during your role. Violating confidentiality obligations, whether intentional or accidental, can result in disciplinary action, including termination, and may carry legal consequences. If you're unsure whether specific information is confidential, it's best to treat it as such and consult your manager or the legal team for clarification."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can my family use the Employee Assistance Program too?"
+      },
+      {
+        "role": "assistant",
+        "content": "The Employee Assistance Program (EAP) at NovaTech Solutions provides free, confidential counseling support for personal, emotional, financial, or work-related challenges, available to all employees and their immediate family members. You can access up to 6 counseling sessions per year with licensed professionals, available via phone, video call, or in-person, depending on your location. The EAP also offers resources on stress management, financial planning, legal consultations, and family support. All conversations are strictly confidential and not shared with the company or your manager. To access the EAP, contact the dedicated helpline number listed on the benefits portal, available 24/7."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How far in advance should I book my trip?"
+      },
+      {
+        "role": "assistant",
+        "content": "For business travel, NovaTech Solutions employees should book flights, hotels, and ground transportation through the approved corporate travel portal at least 5-7 days in advance where possible, to secure better rates and ensure policy compliance. Travel class and hotel category are determined by employee grade level, as outlined in the travel policy document. All domestic and international travel requires prior approval from your manager, submitted through the travel request form, including trip purpose and estimated budget. Employees traveling internationally should also coordinate with HR regarding visa assistance and travel insurance, which is provided by the company for all business trips."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Can I take personal calls at my desk?"
+      },
+      {
+        "role": "assistant",
+        "content": "All employees at NovaTech Solutions are expected to maintain professional and respectful behavior in the workplace, treating colleagues, clients, and visitors with courtesy. This includes punctuality for meetings, maintaining a clean and organized workspace, using inside voices in open areas, and respecting shared resources like meeting rooms and pantries. Personal conflicts should never be brought into professional interactions. Use of offensive language, discriminatory remarks, or disruptive behavior is strictly prohibited and may result in disciplinary action. Employees should also be mindful of noise levels during calls and use designated areas for personal phone conversations to avoid disturbing colleagues."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need pre-authorization for major dental work?"
+      },
+      {
+        "role": "assistant",
+        "content": "Dental coverage is included as part of NovaTech Solutions's broader health benefits package for full-time employees, covering routine check-ups, cleanings, and basic procedures like fillings up to a defined annual limit of INR 15,000 per employee. Major dental procedures such as root canals or orthodontics may be partially covered, subject to policy terms, and typically require pre-authorization from the insurer. To use dental benefits, visit a network dental provider for cashless service, or pay upfront and submit a reimbursement claim through the benefits portal within 60 days of treatment. Dental coverage does not currently extend to dependents unless opted for during open enrollment."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do I need to provide additional documents for BGV?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions conducts background verification (BGV) for all new hires through a certified third-party agency, typically initiated after offer acceptance and completed within 2-3 weeks. The BGV process includes verification of educational qualifications, previous employment history, address proof, and criminal record checks where legally permitted. Candidates will receive a verification consent form and may be contacted directly by the agency for additional documents. While BGV runs in parallel with onboarding, any major discrepancies found could impact continued employment as per the terms outlined in your offer letter. You can check your BGV status by reaching out to HR or the verification agency directly."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What is the minimum tenure before applying for internal roles?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions encourages employees to take ownership of their career growth through Individual Development Plans (IDPs) created collaboratively with their manager during performance discussions. IDPs outline short and long-term career goals, skill gaps, and specific development actions such as training, stretch projects, or mentorship. Internal mobility is actively encouraged, employees who have been in their current role for at least 12 months can apply for internal job postings without needing prior manager approval to apply, though a conversation is recommended. HR also facilitates periodic career conversations and skip-level meetings to help employees explore growth paths aligned with both personal aspirations and business needs."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Does the dress code change for special events?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions follows a smart-casual dress code for regular working days, meaning collared shirts, blouses, trousers, and clean casual footwear are appropriate; avoid overly casual items like flip-flops, ripped jeans, or graphic tees with inappropriate content. On days with client meetings, presentations, or official events, business formal attire is required. Fridays are typically casual dress days, though this may vary by team. Regardless of the dress code, all attire should be neat, clean, and professional in appearance. If you're unsure about appropriate dress for a specific event, check with your manager or HR beforehand."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What's considered inappropriate office attire?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions follows a smart-casual dress code for regular working days, meaning collared shirts, blouses, trousers, and clean casual footwear are appropriate; avoid overly casual items like flip-flops, ripped jeans, or graphic tees with inappropriate content. On days with client meetings, presentations, or official events, business formal attire is required. Fridays are typically casual dress days, though this may vary by team. Regardless of the dress code, all attire should be neat, clean, and professional in appearance. If you're unsure about appropriate dress for a specific event, check with your manager or HR beforehand."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is paternity leave paid in full?"
+      },
+      {
+        "role": "assistant",
+        "content": "Male employees at NovaTech Solutions are entitled to 2 weeks (10 working days) of paid paternity leave, which can be availed within 3 months of the child's birth or adoption. Paternity leave should be requested at least 30 days in advance where possible, or as soon as feasible in the case of early delivery, through the HR portal with supporting documentation such as the birth certificate or hospital records. This leave can be taken in a single block or split into two instances within the eligible window, subject to manager approval. Paternity leave is separate from casual and earned leave balances."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Are training programs self-paced or instructor-led?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers a range of training programs including technical skill-building workshops, leadership development courses, and soft-skills training, delivered through both instructor-led sessions and self-paced online modules. New employees complete mandatory onboarding training within their first 30 days, covering company policies, compliance, and role-specific tools. Additional training nominations can be made by employees or managers based on identified skill gaps or career aspirations, subject to budget approval for external programs. Training completion and certifications are tracked through the internal Learning Management System (LMS), and employees are encouraged to dedicate at least 20 hours per quarter to professional development activities."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How often will I get feedback during a PIP?"
+      },
+      {
+        "role": "assistant",
+        "content": "A Performance Improvement Plan (PIP) may be initiated when an employee's performance consistently falls below expectations despite regular feedback and support. The PIP process at NovaTech Solutions typically spans 60-90 days, during which clear, measurable improvement goals are defined collaboratively between the employee and manager, with regular check-ins (usually bi-weekly) to track progress. HR is involved throughout to ensure fairness and provide additional resources or training if needed. Successful completion of a PIP results in continued employment with regular performance monitoring, while failure to meet the defined goals may lead to further action, including possible termination, as outlined in company policy."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Who approves unpaid leave requests?"
+      },
+      {
+        "role": "assistant",
+        "content": "Unpaid leave may be granted at NovaTech Solutions once an employee has exhausted their casual, sick, and earned leave balances, subject to manager and HR approval. Requests for unpaid leave should be submitted through the HR portal with a clear reason and expected duration, ideally at least 2 weeks in advance for planned circumstances. Unpaid leave exceeding 30 days may affect benefits continuity, such as insurance coverage, and will be communicated clearly by HR beforehand. Extended unpaid leave beyond 90 days requires senior leadership approval and may impact your employment status, so please discuss your specific situation with HR to understand all implications."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is the exit interview mandatory?"
+      },
+      {
+        "role": "assistant",
+        "content": "As part of the offboarding process, HR schedules an exit interview with departing employees, typically during the last week of employment, either in person or via video call. This confidential conversation covers your reasons for leaving, feedback on your role, manager, team dynamics, and overall employee experience, and is used to identify areas for organizational improvement. Participation is voluntary but strongly encouraged, as your honest feedback genuinely helps shape better policies and practices. Exit interview responses are kept confidential and are typically shared with leadership only in aggregate or anonymized form, not attributed to individual employees, unless you explicitly consent otherwise."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Do we have flexible working hour options?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions follows standard working hours of 9:30 AM to 6:30 PM, Monday through Friday, with a one-hour lunch break. Core collaboration hours, when all employees are expected to be online or in the office, are 11:00 AM to 4:00 PM. Some teams may follow flexible start times between 8:30 AM and 10:30 AM, subject to manager approval, as long as 8.5 working hours are completed daily. Please log your hours through the HR portal for accurate attendance tracking. If you need a permanent shift adjustment, submit a request to your manager and HR for review."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What are the password requirements for company systems?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions's password policy requires all employees to use strong passwords of at least 12 characters, combining uppercase and lowercase letters, numbers, and special characters, for all company systems and accounts. Passwords must be changed every 90 days, and reuse of the last 5 passwords is not permitted. Multi-factor authentication (MFA) is mandatory for accessing email, VPN, and critical business applications. Sharing passwords with colleagues, even for convenience, is strictly prohibited and considered a security violation. If you suspect your account has been compromised, immediately change your password and report the incident to the IT security team through the helpdesk portal."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Are salary revisions guaranteed every year?"
+      },
+      {
+        "role": "assistant",
+        "content": "Salary revisions at NovaTech Solutions are typically processed once a year, in April, following the completion of performance reviews, and are directly linked to your performance rating, market benchmarking, and overall company performance. Increments can range based on rating tiers, with top performers receiving higher raises within the approved budget for that cycle. Off-cycle salary revisions may occur in specific cases, such as promotions, retention concerns, or significant role changes, subject to manager and HR approval. Revised compensation details are communicated through a formal letter accessible on the HR portal, along with an updated breakdown of your salary structure, typically effective from April 1st."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "Is bereavement leave paid?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions provides 5 working days of paid bereavement leave in the event of the death of an immediate family member, including spouse, parents, children, or siblings. For extended family members, employees may take up to 2 days of bereavement leave, or use casual/earned leave for additional time as needed. Bereavement leave can be applied retroactively through the HR portal or communicated verbally to your manager, with formal documentation submitted upon return. Our HR team is also available to connect employees with the Employee Assistance Program for grief counseling support during this difficult time. Please reach out to HR directly if you need flexibility beyond the standard allowance."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How many goals should I have per review cycle?"
+      },
+      {
+        "role": "assistant",
+        "content": "At the start of each performance cycle, employees at NovaTech Solutions set individual goals in collaboration with their manager, typically following the OKR (Objectives and Key Results) framework to ensure alignment with team and company priorities. Goals should be specific, measurable, and time-bound, and are documented in the performance management system for tracking throughout the cycle. Mid-cycle check-ins, usually monthly or quarterly, allow for progress discussions and goal adjustments if business priorities shift. It's recommended to have at least 3-5 key goals per cycle to maintain focus. Your manager is available to help refine goals that balance stretch targets with realistic expectations."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "How is my last working day determined?"
+      },
+      {
+        "role": "assistant",
+        "content": "To resign from NovaTech Solutions, submit your resignation letter through the HR portal, clearly stating your intended last working day, and inform your manager directly as a courtesy before or alongside the formal submission. Once submitted, your manager and HR will schedule a discussion to understand your decision and discuss the notice period and transition plan. You'll receive an acknowledgment email confirming your resignation and last working day within 2 business days. It's recommended to begin knowledge transfer and handover documentation as soon as your resignation is accepted, in coordination with your manager, to ensure a smooth transition for your team and replacement."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "What wellness programs does the company offer?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions runs a comprehensive employee wellness program that includes free annual health check-ups, on-site or virtual yoga and fitness sessions twice a week, mental health webinars, and a subsidized gym membership program reimbursing up to INR 2,000 per month. We also organize quarterly wellness challenges with rewards to encourage healthy habits like step counts and hydration tracking. Employees can access these programs by registering through the wellness section of the HR portal. Participation is voluntary but highly encouraged, as we believe employee wellbeing directly contributes to a positive and productive work environment. New wellness initiatives are announced periodically via company-wide communications."
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are NovaTech's HR assistant. Answer questions accurately based on NovaTech Solutions' HR policies."
+      },
+      {
+        "role": "user",
+        "content": "When are annual bonuses paid out?"
+      },
+      {
+        "role": "assistant",
+        "content": "NovaTech Solutions offers an annual performance bonus, typically paid in April following the completion of the fiscal year-end performance review cycle. Bonus amounts are determined based on individual performance ratings, team achievements, and overall company performance, and can range from 5% to 20% of your annual base salary depending on your role and rating. Employees must have completed at least 6 months of service and be actively employed on the disbursement date to be eligible. Bonuses are subject to applicable tax deductions. Specific bonus criteria and targets are communicated by your manager during goal-setting discussions at the start of each cycle."
       }
     ]
   }
