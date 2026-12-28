@@ -10,8 +10,8 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 BASE_MODEL = "meta-llama/Llama-3.2-3B-Instruct"
 ADAPTER_PATH = "outputs/final_adapter"
 SYSTEM_PROMPT = (
-    "You are Aditi's HR assistant. Answer questions accurately "
-    "based on Aditi's Code of Conduct."
+    "You are NovaTech's HR assistant. Answer questions accurately "
+    "based on NovaTech Solutions' HR policies."
 )
 
 if not torch.cuda.is_available():
