@@ -1,13 +1,15 @@
-'''Main QLoRA fine-tuning script'''
-'''
-1. Load your 69 training conversations.
+'''Main QLoRA fine-tuning script (Llama 3.2 3B Instruct, NovaTech HR data)
+
+Run from the repo root:  python scripts/train.py
+
+1. Load the training conversations from dataset/train.json.
 2. Extract assistant responses and their preceding context.
 3. Create a small validation split from the training data.
-4. Load Qwen in 4-bit NF4.
+4. Load Llama 3.2 3B Instruct in 4-bit NF4.
 5. Prepare the model for k-bit training.
 6. Apply LoRA adapters.
 7. Execute training.
-8. Save the final adapter and training metrics.
+8. Save the final adapter and training metrics to outputs/final_adapter.
 '''
 
 
@@ -49,23 +51,23 @@ FINAL_DIR = "outputs/final_adapter"
 
 MAX_LENGTH = 256
 
-EPOCHS = 2
+EPOCHS = 4
 
 BATCH_SIZE = 1
 
 GRADIENT_ACCUMULATION = 16
 
-LEARNING_RATE = 1e-4
+LEARNING_RATE = 2e-4
 
-LORA_R = 4
+LORA_R = 16
 
-LORA_ALPHA = 8
+LORA_ALPHA = 32
 
 LORA_DROPOUT = 0.05
 
 SEED = 42
 
-MAX_STEPS = 1
+MAX_STEPS = -1  # -1 = train for EPOCHS
 
 # ==========================================
 # 2. CHECK CUDA
@@ -366,7 +368,7 @@ quantization_config = BitsAndBytesConfig(
 
 
 # ==========================================
-# 9. LOAD Llama MODEL
+# 9. LOAD LLAMA MODEL
 # ==========================================
 
 print("\nLoading Llama model...")
@@ -394,19 +396,6 @@ model = prepare_model_for_kbit_training(
 
 
 # ==========================================
-# 10. PREPARE MODEL FOR QLORA
-# ==========================================
-
-model = prepare_model_for_kbit_training(
-
-    model,
-
-    use_gradient_checkpointing=True
-
-)
-
-
-# ==========================================
 # 11. APPLY LoRA
 # ==========================================
 
@@ -414,15 +403,17 @@ model = prepare_model_for_kbit_training(
 
 
 lora_config = LoraConfig(
-    r=4,
-    lora_alpha=8,
-    lora_dropout=0.05,
+    r=LORA_R,
+    lora_alpha=LORA_ALPHA,
+    lora_dropout=LORA_DROPOUT,
     target_modules=[
         "q_proj",
-        "v_proj"
+        "k_proj",
+        "v_proj",
+        "o_proj"
     ],
     bias="none",
-    task_type="CAUSAL_LM"
+    task_type=TaskType.CAUSAL_LM
 )
 
 model = get_peft_model(model, lora_config)
@@ -453,7 +444,7 @@ data_collator = DataCollatorForSeq2Seq(
 
 training_args = TrainingArguments(
 
-    output_dir= "./outputs/llama-3.2-3b-company",
+    output_dir=OUTPUT_DIR,
 
     num_train_epochs=EPOCHS,
 
